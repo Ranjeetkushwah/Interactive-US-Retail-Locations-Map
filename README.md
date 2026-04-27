@@ -62,7 +62,7 @@ npm install
 ```bash
 # .env file is already configured with:
 PORT=3001
-GOOGLE_MAPS_API_KEY=AIzaSyDAnh7rtiiJWBSiT6f6eZit0qce9GNP0bc
+GOOGLE_MAPS_API_KEY="your api key"
 DB_PATH=./data/my_pois.db
 ```
 
@@ -93,7 +93,7 @@ npm install
 3. Set up environment variables:
 ```bash
 # .env file is already configured with:
-REACT_APP_GOOGLE_MAPS_API_KEY=AIzaSyDAnh7rtiiJWBSiT6f6eZit0qce9GNP0bc
+REACT_APP_GOOGLE_MAPS_API_KEY="your api key"
 REACT_APP_API_BASE_URL=http://localhost:3001
 ```
 
